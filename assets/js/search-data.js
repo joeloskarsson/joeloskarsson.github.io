@@ -23,7 +23,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/blog/";
           },
-        },{id: "post-icml-paper-quot-scalable-deep-gaussian-markov-random-fields-for-general-graphs-quot-workshop-paper-on-temporal-gnns",
+        },{id: "post-neurips-and-ellis-unconference-2026",
+        
+          title: "NeurIPS and ELLIS UnConference 2026",
+        
+        description: "",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/neurips26/";
+          
+        },
+      },{id: "post-icml-paper-quot-scalable-deep-gaussian-markov-random-fields-for-general-graphs-quot-workshop-paper-on-temporal-gnns",
         
           title: "ICML Paper &quot;Scalable Deep Gaussian Markov Random Fields for General Graphs&quot; + Workshop...",
         
@@ -244,6 +255,9 @@ ninja.data = [{
           description: "",
           section: "News",},{id: "news-two-papers-accepted-to-the-neurips-2026-workshop-on-advances-in-representation-learning-for-earth-observation-together-with-great-teams-of-students-and-collaborators-every-fixed-metric-has-a-blind-spot-a-learned-atmospheric-critic-for-scoring-forecast-realism-gnn-view-visual-inspection-and-explanation-of-graph-based-earth-system-models",
           title: 'Two papers accepted to the NeurIPS 2026 Workshop on Advances in Representation Learning...',
+          description: "",
+          section: "News",},{id: "news-next-week-i-will-be-at-neurips-in-paris-presenting-some-recent-works-see-this-post-for-links-and-details",
+          title: 'Next week I will be at NeurIPS in Paris presenting some recent works....',
           description: "",
           section: "News",},{
         id: 'social-github',
